@@ -24,5 +24,5 @@ This wiki is versioned in-repo at `docs/wiki/` so it stays in sync with the code
 ## Quick links
 
 - Repo: https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge
-- Legacy tool spec (what this app replaces): [`batfile/UNIVERSALATOR_SPEC.md`](../../batfile/UNIVERSALATOR_SPEC.md)
-- CurseForge proxy: [`proxy-php/README.md`](../../proxy-php/README.md)
+- Legacy tool spec (what this app replaces): [`batfile/UNIVERSALATOR_SPEC.md`](https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge/blob/main/batfile/UNIVERSALATOR_SPEC.md)
+- CurseForge proxy: [`proxy-php/README.md`](https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge/blob/main/proxy-php/README.md)
