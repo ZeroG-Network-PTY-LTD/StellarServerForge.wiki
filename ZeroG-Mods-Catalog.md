@@ -45,7 +45,7 @@ Both are configurable from Settings → "ZeroG mods connection":
 - **Catalog URL** — point at a different catalog JSON if you've forked the app for a different
   mod set/org.
 - **CurseForge proxy endpoint** — point at your own deployed proxy (see
-  [`proxy-php/`](../../proxy-php/README.md) or the Cloudflare Workers version in
-  [`proxy/`](../../proxy/README.md)) instead of ZeroG's.
+  [`proxy-php/`](https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge/blob/main/proxy-php/README.md) or the Cloudflare Workers version in
+  [`proxy/`](https://github.com/ZeroG-Network-PTY-LTD/StellarServerForge/blob/main/proxy/curseforge-proxy/README.md)) instead of ZeroG's.
 - **Personal CurseForge API key** (optional) — bypasses any proxy and talks to CurseForge
   directly with your own key. Stored encrypted (see [Security](Security)).
